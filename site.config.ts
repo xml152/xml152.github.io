@@ -16,6 +16,13 @@ export interface SocialItem {
   icon: string;
 }
 
+export interface FriendItem {
+  label: string;
+  href: string;
+  /** 一句话介绍，鼠标悬停时显示（可选） */
+  desc?: string;
+}
+
 export const site = {
   /** 站点上线地址，必须与实际部署地址一致（影响 RSS / sitemap / OG） */
   url: 'https://xml152.github.io',
@@ -55,6 +62,11 @@ export const site = {
     { label: 'RSS', href: '/rss.xml', icon: 'rss' },
     { label: 'Mail', href: 'mailto:hello@example.com', icon: 'mail' },
   ] as SocialItem[],
+
+  /** 友情链接：展示在首页侧栏，数组留空则不显示该面板 */
+  friends: [
+    { label: '我的一位朋友————随缘明镜', href: 'https://www.suiyuanmingjing.cn/' },
+  ] as FriendItem[],
 
   footer: {
     /** 版权起始年份 */

@@ -118,6 +118,27 @@ const topTags = tags.slice(0, 14);
     )
   }
 
+  {
+    site.friends.length > 0 && (
+      <div class="panel">
+        <div class="panel__title">友情链接</div>
+        <div class="friend-list">
+          {site.friends.map((friend) => (
+            <a
+              href={friend.href}
+              title={friend.desc || friend.href}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>{friend.label}</span>
+              <Icon name="external" size={12} />
+            </a>
+          ))}
+        </div>
+      </div>
+    )
+  }
+
   <div class="side-note">
     <strong>// tips</strong>
     <br />

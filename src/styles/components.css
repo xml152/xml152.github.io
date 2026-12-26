@@ -431,6 +431,38 @@
   color: var(--text-muted);
 }
 
+.friend-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.friend-list a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 7px 8px;
+  margin: 0 -8px;
+  border-radius: 8px;
+  font-size: 13.2px;
+  color: var(--text-secondary);
+}
+
+.friend-list a:hover {
+  color: var(--accent-ink);
+  background: var(--accent-soft);
+}
+
+.friend-list .icon {
+  flex: none;
+  color: var(--text-muted);
+}
+
+.friend-list a:hover .icon {
+  color: var(--accent);
+}
+
 .side-note {
   padding: 15px 17px;
   border-radius: var(--r-md);
